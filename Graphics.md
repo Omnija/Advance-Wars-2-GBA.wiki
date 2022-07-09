@@ -26,7 +26,8 @@
 
 | Characters | Offsets | Compressed |
 | --- | --- | --- |
-| Soldier | 115034 | 273 - 277/ 302 - 306 |
+| Soldier | 115034 | 273 - 277 |
+| --- | 1209B4 | 302 - 306 |
 
 
 # CO's
