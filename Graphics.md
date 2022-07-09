@@ -10,3 +10,15 @@
 | Characters | Offsets | Compressed |
 | --- | --- | --- |
 | Soldier | 91CDC | 0 |
+
+
+## Capture Unit
+
+| Dimensions | Image |
+| --- | --- |
+| 2 x 32 | ![Unit-Capture](https://user-images.githubusercontent.com/5616878/178104004-e111d0f5-905b-44f9-9613-c2d86fa2dc1e.gif) |
+
+
+| Characters | Offsets | Compressed |
+| --- | --- | --- |
+| Soldier | 115034 | 273 - 277/ 302 - 306 |
