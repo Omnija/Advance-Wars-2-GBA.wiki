@@ -1,5 +1,6 @@
 # Compressed
 
+# Units
 ## Purchase Unit
 
 | Dimensions | Image |
@@ -22,3 +23,16 @@
 | Characters | Offsets | Compressed |
 | --- | --- | --- |
 | Soldier | 115034 | 273 - 277/ 302 - 306 |
+
+
+# CO's
+
+## Select Commanding Officer
+
+| Dimensions | Image |
+| --- | --- |
+| --- | --- |
+
+| Characters | Offsets | Compressed |
+| --- | --- | --- |
+| --- | --- | --- |
