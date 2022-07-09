@@ -1,5 +1,9 @@
 # Compressed
 
+| Palettes |
+| --- |
+| 10E6E0 |
+
 # Units
 ## Purchase Unit
 
