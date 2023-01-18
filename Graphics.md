@@ -24,13 +24,47 @@
 
 ## Select Commanding Officer
 
-| Dimensions | Image |
-| --- | --- |
-| --- | --- |
+|Part| Dimensions | Image |
+| --- | --- | --- |
+| Face | 8 x 32 | ![Nell](https://user-images.githubusercontent.com/5616878/213222288-c212a8ad-fcab-4672-8ab8-e2d4ed32039b.png) |
 
-| Characters | Offsets | Compressed |
+| Characters | Offsets | Compressed | Palette |
+| --- | --- | --- |--- |
+| Nell | D45C8 | 125 | --- |
+| Andy | D4AC0 | 126 | --- |
+| Max | D5034 | 127 | --- |
+| Olaf | D55F0 | 128 | --- |
+| Sami | D5B30 | 129 | --- |
+| Grit | D6064 | 130 | --- |
+| Kanbei | D654C | 131 | --- |
+| Sonja | D6AE4 | 132 | --- |
+| Eagle | D6FAC | 133 | --- |
+| Drake | D7548 | 134 | --- |
+| Sturm | D7A80 | 135 | --- |
+| Flak | D80B0 | 136 | --- |
+| Lash | D8740 | 137 | --- |
+| Adder | D8C28 | 138 | --- |
+| Hawke | D9110 | 139 | --- |
+| --- | D961C | 140 | --- |
+| Colin | D9AF4 | 141 | --- |
+| Jess | DA024 | 142 | --- |
+| Sensei | DA5D4 | 143 | --- |
+
+|Part| Dimensions | Image |
 | --- | --- | --- |
+| Body | 8 x 32 | --- |
+
+| Characters | Offsets | Compressed | Palette |
+| --- | --- | --- |--- |
+| Nell | --- | --- | --- |
+
+|Part| Dimensions | Image |
 | --- | --- | --- |
+| Dialogue Face | 8 x 32 | --- |
+
+| Characters | Offsets | Compressed | Palette |
+| --- | --- | --- |--- |
+| Nell | --- | --- | --- |
 
 
 # Un-compressed
