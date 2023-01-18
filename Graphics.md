@@ -2,7 +2,7 @@
 
 | Name | Palettes |
 | --- | --- |
-| General Unit | 10E6E0 |
+| General Infantry | 10E6E0 |
 | Orange Star Infantry | E5700 |
 | Blue Moon Infantry | E5800 |
 | Green Earth Infantry | E5900 |
