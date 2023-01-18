@@ -1,8 +1,13 @@
 # Compressed
 
-| Palettes |
-| --- |
-| 10E6E0 |
+| Name | Palettes |
+| --- | --- |
+| General Unit | 10E6E0 |
+| Orange Star Infantry | E5700 |
+| Blue Moon Infantry | E5800 |
+| Green Earth Infantry | E5900 |
+| Yellow Comet Infantry | E5A00 |
+| Black Hole Infantry | E5B00 |
 
 # Units
 ## Purchase Unit
@@ -26,41 +31,41 @@
 
 |Part| Dimensions | Image |
 | --- | --- | --- |
-| Face | 8 x 32 | ![Nell](https://user-images.githubusercontent.com/5616878/213222288-c212a8ad-fcab-4672-8ab8-e2d4ed32039b.png) |
+| Head | 8 x 32 | ![Nell](https://user-images.githubusercontent.com/5616878/213225250-8a776d47-d4d5-4b85-a20a-d29e8de1ba34.png) |
 
 | Characters | Offsets | Compressed | Palette |
 | --- | --- | --- |--- |
-| Nell | D45C8 | 125 | --- |
-| Andy | D4AC0 | 126 | --- |
-| Max | D5034 | 127 | --- |
-| Olaf | D55F0 | 128 | --- |
-| Sami | D5B30 | 129 | --- |
-| Grit | D6064 | 130 | --- |
-| Kanbei | D654C | 131 | --- |
-| Sonja | D6AE4 | 132 | --- |
-| Eagle | D6FAC | 133 | --- |
-| Drake | D7548 | 134 | --- |
-| Sturm | D7A80 | 135 | --- |
-| Flak | D80B0 | 136 | --- |
-| Lash | D8740 | 137 | --- |
-| Adder | D8C28 | 138 | --- |
-| Hawke | D9110 | 139 | --- |
-| --- | D961C | 140 | --- |
-| Colin | D9AF4 | 141 | --- |
-| Jess | DA024 | 142 | --- |
-| Sensei | DA5D4 | 143 | --- |
+| Nell | D45C8 | 125 | E4400 |
+| Andy | D4AC0 | 126 | E4500 |
+| Max | D5034 | 127 | E4600 |
+| Olaf | D55F0 | 128 | E4700 |
+| Sami | D5B30 | 129 | E4800 |
+| Grit | D6064 | 130 | E4900 |
+| Kanbei | D654C | 131 | E4A00 |
+| Sonja | D6AE4 | 132 | E4B00 |
+| Eagle | D6FAC | 133 | E4C00 |
+| Drake | D7548 | 134 | E4D00 |
+| Sturm | D7A80 | 135 | E4E00 |
+| Flak | D80B0 | 136 | E4F00 |
+| Lash | D8740 | 137 | E5000 |
+| Adder | D8C28 | 138 | E5100 |
+| Hawke | D9110 | 139 | E5200 |
+| Hachi | D961C | 140 | E5300 |
+| Colin | D9AF4 | 141 | E5400 |
+| Jess | DA024 | 142 | E5500 |
+| Sensei | DA5D4 | 143 | E5600 |
 
 |Part| Dimensions | Image |
 | --- | --- | --- |
-| Body | 8 x 32 | ![nell body](https://user-images.githubusercontent.com/5616878/213223317-ac5f61fe-991d-4c48-89d7-bb1affd99b93.png) |
+| Body | 8 x 32 | ![nell body](https://user-images.githubusercontent.com/5616878/213225325-eacee1c6-8427-4670-a10b-4f55f20cf5a6.png) |
 
 | Characters | Offsets | Compressed | Palette |
 | --- | --- | --- |--- |
-| Nell | DAABC | 144 | --- |
+| Nell | DAABC | 144 | E4400 |
 
 |Part| Dimensions | Image |
 | --- | --- | --- |
-| Dialogue Face | 8 x 32 | --- |
+| Face | 8 x 32 | --- |
 
 | Characters | Offsets | Compressed | Palette |
 | --- | --- | --- |--- |
