@@ -65,11 +65,11 @@
 
 |Part| Dimensions | Image |
 | --- | --- | --- |
-| Face | 8 x 32 | --- |
+| Face | 6 x 32 | ![nell face](https://user-images.githubusercontent.com/5616878/213228212-27ce62bf-442e-4326-be11-e530725141c9.png) |
 
 | Characters | Offsets | Compressed | Palette |
 | --- | --- | --- |--- |
-| Nell | --- | --- | --- |
+| Nell | E8038 | 163 | E4400 |
 
 
 # Un-compressed
