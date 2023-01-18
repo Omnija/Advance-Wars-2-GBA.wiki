@@ -52,11 +52,11 @@
 
 |Part| Dimensions | Image |
 | --- | --- | --- |
-| Body | 8 x 32 | --- |
+| Body | 8 x 32 | ![nell body](https://user-images.githubusercontent.com/5616878/213223317-ac5f61fe-991d-4c48-89d7-bb1affd99b93.png) |
 
 | Characters | Offsets | Compressed | Palette |
 | --- | --- | --- |--- |
-| Nell | --- | --- | --- |
+| Nell | DAABC | 144 | --- |
 
 |Part| Dimensions | Image |
 | --- | --- | --- |
