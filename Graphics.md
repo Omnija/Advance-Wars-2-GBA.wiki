@@ -29,17 +29,18 @@
 
 # CO's
 
-## Commander Names
+## Select Commanding Officer
+### Commander Names
 
-| Dimensions | Image |
-| --- | --- |
-| 1 x 32 | ![Co Names](https://user-images.githubusercontent.com/5616878/213890081-dd192990-5a5e-4639-addc-3290ce91ec64.png) |
+|Part| Dimensions | Image |
+| --- | --- | --- |
+| Name | 1 x 32 | ![Co Names](https://user-images.githubusercontent.com/5616878/213890081-dd192990-5a5e-4639-addc-3290ce91ec64.png) |
 
 | Characters | Offsets | Compressed | Palette |
 | --- | --- | --- |--- |
 | Nell | F545C | 235 | 10E6E0 |
 
-## Select Commanding Officer
+### Commanding Officer Head
 
 |Part| Dimensions | Image |
 | --- | --- | --- |
@@ -67,6 +68,8 @@
 | Jess | DA024 | 142 | E5500 |
 | Sensei | DA5D4 | 143 | E5600 |
 
+### Commanding Officer Body
+
 |Part| Dimensions | Image |
 | --- | --- | --- |
 | Body | 8 x 32 | ![nell body](https://user-images.githubusercontent.com/5616878/213225325-eacee1c6-8427-4670-a10b-4f55f20cf5a6.png) |
@@ -74,6 +77,8 @@
 | Characters | Offsets | Compressed | Palette |
 | --- | --- | --- |--- |
 | Nell | DAABC | 144 | E4400 |
+
+### Commanding Officer Dialogue
 
 |Part| Dimensions | Image |
 | --- | --- | --- |
