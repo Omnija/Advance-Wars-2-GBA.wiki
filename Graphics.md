@@ -1,5 +1,6 @@
 # Compressed
 
+## Palettes
 | Name | Palettes |
 | --- | --- |
 | General Infantry | 10E6E0 |
