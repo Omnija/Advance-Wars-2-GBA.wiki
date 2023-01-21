@@ -12,14 +12,14 @@
 | Black Hole Infantry | E5B00 |
 
 ## Units
-### Purchase Unit
+### `Purchase Unit`
 
 | Characters | Offsets | Compressed | Dimensions | Image |
 | --- | --- | --- | --- | --- |
 | Soldier | 91CDC | 0 | 4 x 32 | ![Soldier](https://user-images.githubusercontent.com/5616878/178103796-89506fee-6b30-4f4e-879a-c402f9f28358.png) |
 
 
-### Capture Unit
+### `Capture Unit`
 
 | Characters | Offsets | Compressed | Dimensions | Image |
 | --- | --- | --- | --- | --- |
@@ -28,7 +28,7 @@
 
 
 ## Commanding Officer (CO's)
-### Commander Names
+### `CO's Names`
 
 |Part| Dimensions | Image |
 | --- | --- | --- |
@@ -38,7 +38,7 @@
 | --- | --- | --- |--- |
 | Nell | F545C | 235 | 10E6E0 |
 
-### Commanding Officer Head
+### `CO's Head`
 
 |Part| Dimensions | Image |
 | --- | --- | --- |
@@ -66,7 +66,7 @@
 | Jess | DA024 | 142 | E5500 |
 | Sensei | DA5D4 | 143 | E5600 |
 
-### Commanding Officer Body
+### `CO's Body`
 
 |Part| Dimensions | Image |
 | --- | --- | --- |
@@ -76,7 +76,7 @@
 | --- | --- | --- |--- |
 | Nell | DAABC | 144 | E4400 |
 
-### Commanding Officer Dialogue
+### `CO's Face`
 
 |Part| Dimensions | Image |
 | --- | --- | --- |
