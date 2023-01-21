@@ -11,15 +11,15 @@
 | Yellow Comet Infantry | E5A00 |
 | Black Hole Infantry | E5B00 |
 
-# Units
-## Purchase Unit
+## Units
+### Purchase Unit
 
 | Characters | Offsets | Compressed | Dimensions | Image |
 | --- | --- | --- | --- | --- |
 | Soldier | 91CDC | 0 | 4 x 32 | ![Soldier](https://user-images.githubusercontent.com/5616878/178103796-89506fee-6b30-4f4e-879a-c402f9f28358.png) |
 
 
-## Capture Unit
+### Capture Unit
 
 | Characters | Offsets | Compressed | Dimensions | Image |
 | --- | --- | --- | --- | --- |
@@ -27,9 +27,7 @@
 | --- | 1209B4 | 302 - 306 | 2 x 32 | ![Unit-Capture](https://user-images.githubusercontent.com/5616878/178104004-e111d0f5-905b-44f9-9613-c2d86fa2dc1e.gif) |
 
 
-# CO's
-
-## Select Commanding Officer
+## Commanding Officer (CO's)
 ### Commander Names
 
 |Part| Dimensions | Image |
