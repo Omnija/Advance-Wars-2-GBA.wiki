@@ -1,6 +1,6 @@
 # Compressed
 
-## Palettes
+### `Palettes`
 
 | Name | Palettes |
 | --- | --- |
