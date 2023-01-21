@@ -1,6 +1,7 @@
 # Compressed
 
 ## Palettes
+
 | Name | Palettes |
 | --- | --- |
 | General Infantry | 10E6E0 |
@@ -27,6 +28,16 @@
 
 
 # CO's
+
+## Commanding Officer Names
+
+| Dimensions | Image |
+| --- | --- |
+| 1 x 32 | ![Co Names](https://user-images.githubusercontent.com/5616878/213890081-dd192990-5a5e-4639-addc-3290ce91ec64.png) |
+
+| Characters | Offsets | Compressed | Palette |
+| --- | --- | --- |--- |
+| Nell | F545C | 235 | 10E6E0 |
 
 ## Select Commanding Officer
 
