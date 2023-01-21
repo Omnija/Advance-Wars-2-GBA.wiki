@@ -29,7 +29,7 @@
 
 # CO's
 
-## Commanding Officer Names
+## Commander Names
 
 | Dimensions | Image |
 | --- | --- |
