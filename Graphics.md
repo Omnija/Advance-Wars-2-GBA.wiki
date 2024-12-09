@@ -75,6 +75,24 @@
 | Characters | Offsets | Compressed | Palette |
 | --- | --- | --- |--- |
 | Nell | DAABC | 144 | E4400 |
+| Andy | DB13C | 145 | E4500 |
+| Max | DB978 | 146 | E4600 |
+| Olaf | DC2B8 | 147 | E4700 |
+| Sami | DCC9C | 148 | E4800 |
+| Grit | DD718 | 149 | E4900 |
+| Kanbei | DDEF0 | 150 | E4A00 |
+| Sonja | DE888 | 151 | E4B00 |
+| Eagle | DEF04 | 152 | E4C00 |
+| Drake | DF6CC | 153 | E4D00 |
+| Sturm | DFF98 | 154 | E4E00 |
+| Flak | E0468 | 155 | E4F00 |
+| Lash | E0D7C | 156 | E5000 |
+| Adder | E1560 | 157 | E5100 |
+| Hawke | E1C44 | 158 | E5200 |
+| Hachi | E22D4 | 159 | E5300 |
+| Colin | E2AEC | 160 | E5400 |
+| Jess | E322C | 161 | E5500 |
+| Sensei | E3B18 | 162 | E5600 |
 
 ### `CO's Face`
 
